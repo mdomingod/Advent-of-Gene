@@ -1,2 +1,2 @@
 # Advent-of-Gene
-My solution for the Advent of Gene challenge
+Welcome to my solutions for the Advent of Gene challenge!
